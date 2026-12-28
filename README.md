@@ -15,10 +15,10 @@ Cybersecurity | AI/ML | Web Development | Cloud | Automation | Browser Agents
 
 <table>
   <tr>
-    <td width="42%" valign="top">
-      <img src="./assets/sandeep-ascii.svg" alt="SKS block letters terminal">
+    <td width="50%" valign="top">
+      <img src="./assets/sandeep-ascii.svg" alt="SKS block letters terminal" width="100%">
     </td>
-    <td width="58%" valign="top">
+    <td width="50%" valign="top">
 
 ### `sandeep@github ~ $ whoami`
 
