@@ -1,3 +1,16 @@
+```
+sandeep@github: ~/portrait
+─────────────────────────────────────────────────────────────────
+sandeep@github ~ $ ./portrait --ascii
+
+  ███████╗██╗  ██╗███████╗
+  ██╔════╝██║ ██╔╝██╔════╝
+  ███████╗█████╔╝ ███████╗
+  ╚════██║██╔═██╗ ╚════██║
+  ███████║██║  ██╗███████║
+  ╚══════╝╚═╝  ╚═╝╚══════╝
+```
+
 # Development Notes
 
 This repository generates a GitHub profile README using local Python scripts and SVG-only animations. No JavaScript is required inside the README.
