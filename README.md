@@ -16,7 +16,20 @@ Cybersecurity | AI/ML | Web Development | Cloud | Automation | Browser Agents
 <table>
   <tr>
     <td width="42%" valign="top">
-      <img src="./assets/sandeep-ascii.svg" alt="Animated ASCII portrait for Sandeep Kumar Sahu">
+
+```
+sandeep@github: ~/portrait
+─────────────────────────────────────
+sandeep@github ~ $ ./portrait --ascii
+
+  ███████╗██╗  ██╗███████╗
+  ██╔════╝██║ ██╔╝██╔════╝
+  ███████╗█████╔╝ ███████╗
+  ╚════██║██╔═██╗ ╚════██║
+  ███████║██║  ██╗███████║
+  ╚══════╝╚═╝  ╚═╝╚══════╝
+```
+
     </td>
     <td width="58%" valign="top">
 
