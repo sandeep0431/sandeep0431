@@ -16,20 +16,7 @@ Cybersecurity | AI/ML | Web Development | Cloud | Automation | Browser Agents
 <table>
   <tr>
     <td width="42%" valign="top">
-
-```
-sandeep@github: ~/portrait
-─────────────────────────────────────
-sandeep@github ~ $ ./portrait --ascii
-
-  ███████╗██╗  ██╗███████╗
-  ██╔════╝██║ ██╔╝██╔════╝
-  ███████╗█████╔╝ ███████╗
-  ╚════██║██╔═██╗ ╚════██║
-  ███████║██║  ██╗███████║
-  ╚══════╝╚═╝  ╚═╝╚══════╝
-```
-
+      <img src="./assets/sandeep-ascii.svg" alt="SKS block letters terminal">
     </td>
     <td width="58%" valign="top">
 

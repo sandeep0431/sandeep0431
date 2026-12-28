@@ -2,19 +2,29 @@
 <title id="title">SKS block letters terminal</title>
 <desc id="desc">Big block ASCII art for SKS in a terminal frame.</desc>
 <style>
-.panel{fill:#0d1117;stroke:#30363d;stroke-width:1}.bar{fill:#161b22}.dot-red{fill:#ff5f56}.dot-yellow{fill:#ffbd2e}.dot-green{fill:#27c93f}.prompt{fill:#58a6ff;font:600 13px ui-monospace,SFMono-Regular,Consolas,Liberation Mono,monospace}.title{fill:#8b949e;font:11px ui-monospace,SFMono-Regular,Consolas,Liberation Mono,monospace}.ascii{fill:#7ee787;font:13px ui-monospace,SFMono-Regular,Consolas,Liberation Mono,monospace;white-space:pre}.row{opacity:0;animation:scan .4s ease forwards}@keyframes scan{from{opacity:0;transform:translateY(2px)}to{opacity:1;transform:translateY(0)}}@media (prefers-reduced-motion: reduce){.row{animation:none;opacity:1}}
+.panel{fill:#0d1117;stroke:#30363d;stroke-width:1}
+.bar{fill:#161b22}
+.dot-red{fill:#ff5f56}
+.dot-yellow{fill:#ffbd2e}
+.dot-green{fill:#27c93f}
+.prompt{fill:#58a6ff;font:600 13px ui-monospace,SFMono-Regular,Consolas,Liberation Mono,monospace}
+.title{fill:#8b949e;font:11px ui-monospace,SFMono-Regular,Consolas,Liberation Mono,monospace}
+.ascii{fill:#39ff14;font:bold 14px ui-monospace,SFMono-Regular,Consolas,Liberation Mono,monospace;white-space:pre}
+.row{opacity:0;animation:scan .4s ease forwards}
+@keyframes scan{from{opacity:0;transform:translateY(2px)}to{opacity:1;transform:translateY(0)}}
+@media (prefers-reduced-motion: reduce){.row{animation:none;opacity:1}}
 </style>
 <rect class="panel" x="0.5" y="0.5" width="456" height="259" rx="8"/>
 <rect class="bar" x="1" y="1" width="455" height="32" rx="8"/>
-<circle class="dot-red" cx="18" cy="16" r="4.5"/>
+<circle class="dot-red"    cx="18" cy="16" r="4.5"/>
 <circle class="dot-yellow" cx="32" cy="16" r="4.5"/>
-<circle class="dot-green" cx="46" cy="16" r="4.5"/>
-<text class="title" x="228" y="20" text-anchor="middle">sandeep@github: ~/portrait</text>
-<text class="prompt" x="20" y="52">sandeep@github ~ $ ./portrait --ascii</text>
-<text class="ascii row" x="22" y="85"  style="animation-delay:0.08s"> ███████╗██╗  ██╗███████╗</text>
-<text class="ascii row" x="22" y="105" style="animation-delay:0.14s"> ██╔════╝██║ ██╔╝██╔════╝</text>
-<text class="ascii row" x="22" y="125" style="animation-delay:0.20s"> ███████╗█████╔╝ ███████╗</text>
-<text class="ascii row" x="22" y="145" style="animation-delay:0.26s"> ╚════██║██╔═██╗ ╚════██║</text>
-<text class="ascii row" x="22" y="165" style="animation-delay:0.32s"> ███████║██║  ██╗███████║</text>
-<text class="ascii row" x="22" y="185" style="animation-delay:0.38s"> ╚══════╝╚═╝  ╚═╝╚══════╝</text>
+<circle class="dot-green"  cx="46" cy="16" r="4.5"/>
+<text class="title"  x="228" y="20" text-anchor="middle">sandeep@github: ~/portrait</text>
+<text class="prompt" x="20"  y="52">sandeep@github ~ $ ./portrait --ascii</text>
+<text class="ascii row" x="22" y="88"  style="animation-delay:0.08s"> ███████╗██╗  ██╗███████╗</text>
+<text class="ascii row" x="22" y="108" style="animation-delay:0.14s"> ██╔════╝██║ ██╔╝██╔════╝</text>
+<text class="ascii row" x="22" y="128" style="animation-delay:0.20s"> ███████╗█████╔╝ ███████╗</text>
+<text class="ascii row" x="22" y="148" style="animation-delay:0.26s"> ╚════██║██╔═██╗ ╚════██║</text>
+<text class="ascii row" x="22" y="168" style="animation-delay:0.32s"> ███████║██║  ██╗███████║</text>
+<text class="ascii row" x="22" y="188" style="animation-delay:0.38s"> ╚══════╝╚═╝  ╚═╝╚══════╝</text>
 </svg>
