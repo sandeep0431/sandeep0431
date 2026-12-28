@@ -1,59 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="457" height="524" viewBox="0 0 457 524" role="img" aria-labelledby="title desc">
-<title id="title">Animated ASCII portrait for Sandeep Kumar Sahu</title>
-<desc id="desc">Character-based terminal portrait generated from source photo.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="457" height="260" viewBox="0 0 457 260" role="img" aria-labelledby="title desc">
+<title id="title">SKS block letters terminal</title>
+<desc id="desc">Big block ASCII art for SKS in a terminal frame.</desc>
 <style>
-.panel{fill:#0d1117;stroke:#30363d;stroke-width:1}.bar{fill:#161b22}.dot-red{fill:#ff5f56}.dot-yellow{fill:#ffbd2e}.dot-green{fill:#27c93f}.prompt{fill:#58a6ff;font:600 13px ui-monospace,SFMono-Regular,Consolas,Liberation Mono,monospace}.title{fill:#8b949e;font:11px ui-monospace,SFMono-Regular,Consolas,Liberation Mono,monospace}.ascii{fill:#7ee787;font:8.5px ui-monospace,SFMono-Regular,Consolas,Liberation Mono,monospace;white-space:pre}.row{opacity:0;animation:scan .4s ease forwards}@keyframes scan{from{opacity:0;transform:translateY(2px)}to{opacity:1;transform:translateY(0)}}@media (prefers-reduced-motion: reduce){.row{animation:none;opacity:1}}
+.panel{fill:#0d1117;stroke:#30363d;stroke-width:1}.bar{fill:#161b22}.dot-red{fill:#ff5f56}.dot-yellow{fill:#ffbd2e}.dot-green{fill:#27c93f}.prompt{fill:#58a6ff;font:600 13px ui-monospace,SFMono-Regular,Consolas,Liberation Mono,monospace}.title{fill:#8b949e;font:11px ui-monospace,SFMono-Regular,Consolas,Liberation Mono,monospace}.ascii{fill:#7ee787;font:13px ui-monospace,SFMono-Regular,Consolas,Liberation Mono,monospace;white-space:pre}.row{opacity:0;animation:scan .4s ease forwards}@keyframes scan{from{opacity:0;transform:translateY(2px)}to{opacity:1;transform:translateY(0)}}@media (prefers-reduced-motion: reduce){.row{animation:none;opacity:1}}
 </style>
-<rect class="panel" x="0.5" y="0.5" width="456" height="523" rx="8"/>
+<rect class="panel" x="0.5" y="0.5" width="456" height="259" rx="8"/>
 <rect class="bar" x="1" y="1" width="455" height="32" rx="8"/>
-<circle class="dot-red" cx="18" cy="16" r="4.5"/><circle class="dot-yellow" cx="32" cy="16" r="4.5"/><circle class="dot-green" cx="46" cy="16" r="4.5"/>
+<circle class="dot-red" cx="18" cy="16" r="4.5"/>
+<circle class="dot-yellow" cx="32" cy="16" r="4.5"/>
+<circle class="dot-green" cx="46" cy="16" r="4.5"/>
 <text class="title" x="228" y="20" text-anchor="middle">sandeep@github: ~/portrait</text>
 <text class="prompt" x="20" y="52">sandeep@github ~ $ ./portrait --ascii</text>
-<text class="ascii row" x="22" y="70.0" style="animation-delay:0.080s">                           .:::::.</text>
-<text class="ascii row" x="22" y="79.2" style="animation-delay:0.104s">                    ;;=++**********+++==;:..</text>
-<text class="ascii row" x="22" y="88.4" style="animation-delay:0.128s">                   =************************=;</text>
-<text class="ascii row" x="22" y="97.6" style="animation-delay:0.152s">                  :*************##*#####****++;</text>
-<text class="ascii row" x="22" y="106.8" style="animation-delay:0.176s">                  *######################*****=</text>
-<text class="ascii row" x="22" y="116.0" style="animation-delay:0.200s">                 :###%%###%%%%%%######*######*:</text>
-<text class="ascii row" x="22" y="125.2" style="animation-delay:0.224s">                 =%%##%%#%#####%%%%%###******=</text>
-<text class="ascii row" x="22" y="134.4" style="animation-delay:0.248s">                 *%%%%%%############****+**++*:</text>
-<text class="ascii row" x="22" y="143.6" style="animation-delay:0.272s">                 *%###########****+++=+++++====.</text>
-<text class="ascii row" x="22" y="152.8" style="animation-delay:0.296s">                 +%####**++========;;====:     ;</text>
-<text class="ascii row" x="22" y="162.0" style="animation-delay:0.320s">                 +%###*++==;;;;;;;;;;;;:.</text>
-<text class="ascii row" x="22" y="171.2" style="animation-delay:0.344s">                 :#**+===;;;;;;;;;;;;;;;;====+=;;</text>
-<text class="ascii row" x="22" y="180.4" style="animation-delay:0.368s">                  ;=;;;;;;==========;;+++****++===.</text>
-<text class="ascii row" x="22" y="189.6" style="animation-delay:0.392s">                  .=;=++++**++*++++==:;+++++++===.</text>
-<text class="ascii row" x="22" y="198.8" style="animation-delay:0.416s">                   ;*#*+++++*****+===:.==+***+=+=:</text>
-<text class="ascii row" x="22" y="208.0" style="animation-delay:0.440s">                    **;***##+*****+===::==+++++=::.</text>
-<text class="ascii row" x="22" y="217.2" style="animation-delay:0.464s">                     ;+##***+++++++++;: .:.;====;</text>
-<text class="ascii row" x="22" y="226.4" style="animation-delay:0.488s">                      ;=++++++=====++;;:. :;;;::.</text>
-<text class="ascii row" x="22" y="235.6" style="animation-delay:0.512s">                ;=;;;;;=;;;;;;;=+==++;;;;. ::==;;;:.</text>
-<text class="ascii row" x="22" y="244.8" style="animation-delay:0.536s">                =====;;=;;;;;;=++=;:;====;:;.;*++==;</text>
-<text class="ascii row" x="22" y="254.0" style="animation-delay:0.560s">               .============+****==+*#**++**=:;==+==</text>
-<text class="ascii row" x="22" y="263.2" style="animation-delay:0.584s">               ;++++++++++++*++++*####*****++=;=====.</text>
-<text class="ascii row" x="22" y="272.4" style="animation-delay:0.608s">               *+++*+++++++*++*******++++++=;;*##+;;:</text>
-<text class="ascii row" x="22" y="281.6" style="animation-delay:0.632s">              :*++******+++*##%#***+++++=+=;::;=++===</text>
-<text class="ascii row" x="22" y="290.8" style="animation-delay:0.656s">              +#********+++********+++++++++=;..:=+==</text>
-<text class="ascii row" x="22" y="300.0" style="animation-delay:0.680s">              *#******#***+=+++==++++*###**+;:.::=++:</text>
-<text class="ascii row" x="22" y="309.2" style="animation-delay:0.704s">             :**##*#*********++++++++=====;;:..:;+*;</text>
-<text class="ascii row" x="22" y="318.4" style="animation-delay:0.728s">             =++*#####**####**+++++===++++***+==+*; .</text>
-<text class="ascii row" x="22" y="327.6" style="animation-delay:0.752s">            .+=++*##############******######****+: ..</text>
-<text class="ascii row" x="22" y="336.8" style="animation-delay:0.776s">            ;**+=+*############%#########%#####=.....</text>
-<text class="ascii row" x="22" y="346.0" style="animation-delay:0.800s">            +***+++***###%%%##%%%%%%%%%%%%###*: .....</text>
-<text class="ascii row" x="22" y="355.2" style="animation-delay:0.824s">           .******++*****####%%%##########**=  ......</text>
-<text class="ascii row" x="22" y="364.4" style="animation-delay:0.848s">           ;*+*********##***########******+=+;:......</text>
-<text class="ascii row" x="22" y="373.6" style="animation-delay:0.872s">           +++**********#######***********=+%#*=:....</text>
-<text class="ascii row" x="22" y="382.8" style="animation-delay:0.896s">          .++***************************+=;*++*##+=;:.:.</text>
-<text class="ascii row" x="22" y="392.0" style="animation-delay:0.920s">          .;=++****************+++=+++++=;:++:::;;;;:.:;</text>
-<text class="ascii row" x="22" y="401.2" style="animation-delay:0.944s">          ::;=====+**++************++++=;;;;#=;+++++*;.:.</text>
-<text class="ascii row" x="22" y="410.4" style="animation-delay:0.968s">          :;;;;===;;=++++++++*****#%%###+:;;*+++****+=:</text>
-<text class="ascii row" x="22" y="419.6" style="animation-delay:0.992s">         :. .;==;=+=;:=**++++*+=**#######*=;+******+.:+=.</text>
-<text class="ascii row" x="22" y="428.8" style="animation-delay:1.016s">         =**+;:;+=;=+=::=++++*#=:;++**#####==###***=;  =+</text>
-<text class="ascii row" x="22" y="438.0" style="animation-delay:1.040s">           :+##=.;+;:=+=::;:;;=##;:=;==*****=*#*#+;=;;. ..</text>
-<text class="ascii row" x="22" y="447.2" style="animation-delay:1.064s">             :=##=.==;:;==;;=;;:+%*=+;:;;+****##+:=::.:;</text>
-<text class="ascii row" x="22" y="456.4" style="animation-delay:1.088s">        .:.::   ;*#::==;:;===++=::**+*=:::=***##+ .+:  .=.</text>
-<text class="ascii row" x="22" y="465.6" style="animation-delay:1.112s">       ;;; =#*;:  :*=:;==:.;+=+*+;:=***+::.:+#%+++ .+....=</text>
-<text class="ascii row" x="22" y="474.8" style="animation-delay:1.136s">       :*:: *#*;*   :;;:;==..===**=.;*+*+;;: =%=++= :; ....</text>
-<text class="ascii row" x="22" y="484.0" style="animation-delay:1.160s">        =+:.:*#;==  =.:;;:;+;.:==*#+::+++++:: ;=:*;; ;: .:</text>
-<text class="ascii row" x="22" y="493.2" style="animation-delay:1.184s">         *;:.;**:+: :+.:+=::+=: ;;+%*:.=++++:: ;.+=+  =. .:</text>
+<text class="ascii row" x="22" y="85"  style="animation-delay:0.08s"> ███████╗██╗  ██╗███████╗</text>
+<text class="ascii row" x="22" y="105" style="animation-delay:0.14s"> ██╔════╝██║ ██╔╝██╔════╝</text>
+<text class="ascii row" x="22" y="125" style="animation-delay:0.20s"> ███████╗█████╔╝ ███████╗</text>
+<text class="ascii row" x="22" y="145" style="animation-delay:0.26s"> ╚════██║██╔═██╗ ╚════██║</text>
+<text class="ascii row" x="22" y="165" style="animation-delay:0.32s"> ███████║██║  ██╗███████║</text>
+<text class="ascii row" x="22" y="185" style="animation-delay:0.38s"> ╚══════╝╚═╝  ╚═╝╚══════╝</text>
 </svg>
